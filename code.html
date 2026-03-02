@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LogiRecruit - 物流求人LP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans JP", "sans-serif"],
+                        "sans": ["Noto Sans JP", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-2">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">local_shipping</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">LogiRecruit</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 hover:text-primary dark:text-slate-300 dark:hover:text-primary transition-colors" href="#">ホーム</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary dark:text-slate-300 dark:hover:text-primary transition-colors" href="#">求人情報</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary dark:text-slate-300 dark:hover:text-primary transition-colors" href="#">会社概要</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary dark:text-slate-300 dark:hover:text-primary transition-colors" href="#">お問い合わせ</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex h-9 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-white shadow-sm hover:bg-primary/90 transition-all focus:ring-2 focus:ring-primary/20">
+                        ログイン
+                    </button>
+<button class="md:hidden p-2 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative py-12 md:py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+<div class="relative overflow-hidden rounded-2xl bg-slate-900 dark:bg-slate-800 shadow-xl">
+<div class="absolute inset-0 z-0">
+<img alt="Modern bright logistics warehouse interior" class="h-full w-full object-cover opacity-40 mix-blend-overlay" data-alt="Modern logistics warehouse interior with shelving" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJd-vQpHldleFA4v0DjQX3CaM64s1X1TOlzG91_Fxb2BPwpPmvQbicdf7beJiagTpteI_6NCE_tO2HbLG2BJ439v4eRy6Qdk4S_gC1a0YoyButmUMfcrGcLJSbTVwPjJQtI7jLOegWSZK79xIcbnVs1yy_2LQ2mbJ7vufJZVSdc2KHfDV8DPCXMJ4-t7sTmjA6bbvvoezMoH1PHwR8znkPNKKCYz47hdKQO_wnhxcQ-bPv90hwDvYLsql9gpmLtMWTYs7yMg4cMQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-slate-900/90 to-slate-900/40"></div>
+</div>
+<div class="relative z-10 flex flex-col items-start justify-center px-6 py-16 md:px-12 md:py-24 lg:px-16">
+<div class="max-w-2xl">
+<h1 class="text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl mb-6">
+                                物流の未来を、<br class="hidden md:block"/>共につくる。
+                            </h1>
+<p class="text-lg text-slate-200 md:text-xl font-normal leading-relaxed mb-8 max-w-xl">
+                                あなたの力で、明日を届ける。私たちは、情熱を持ったプロフェッショナルと、世界を動かす物流の現場をつなぎます。
+                            </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="inline-flex h-12 items-center justify-center rounded-lg bg-primary px-8 text-base font-bold text-white transition-all hover:bg-blue-600 focus:ring-4 focus:ring-primary/30 shadow-lg shadow-primary/30">
+                                    今すぐ応募する
+                                </button>
+<button class="inline-flex h-12 items-center justify-center rounded-lg bg-white/10 px-8 text-base font-bold text-white backdrop-blur-sm transition-all hover:bg-white/20 focus:ring-4 focus:ring-white/30 border border-white/20">
+                                    詳細を見る
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-12 bg-white dark:bg-background-dark">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="mb-8 md:hidden">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">選ばれる理由</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group relative flex flex-col gap-4 rounded-xl border border-slate-100 bg-background-light p-6 transition-all hover:border-primary/20 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/50">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-white dark:bg-slate-800 shadow-sm ring-1 ring-slate-900/5 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-2xl">schedule</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">柔軟なシフト</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                                    ライフスタイルに合わせた働き方が可能です。早朝、夜間、週末など、あなたのご都合に合わせてシフトを調整できます。
+                                </p>
+</div>
+</div>
+<div class="group relative flex flex-col gap-4 rounded-xl border border-slate-100 bg-background-light p-6 transition-all hover:border-primary/20 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/50">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-white dark:bg-slate-800 shadow-sm ring-1 ring-slate-900/5 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-2xl">payments</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">充実の給与体系</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                                    業界トップクラスの待遇とボーナス。透明性の高い評価制度で、あなたの頑張りをしっかりと給与に反映します。
+                                </p>
+</div>
+</div>
+<div class="group relative flex flex-col gap-4 rounded-xl border border-slate-100 bg-background-light p-6 transition-all hover:border-primary/20 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/50">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-white dark:bg-slate-800 shadow-sm ring-1 ring-slate-900/5 group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary text-2xl">trending_up</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">キャリアアップ支援</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+                                    管理職への明確なキャリアパスをご用意。研修やメンター制度を通じて、あなたの成長を全力でサポートします。
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24">
+<div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+<div class="mb-10 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+<div>
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl">募集職種</h2>
+<p class="mt-2 text-slate-600 dark:text-slate-400">現在、以下のポジションで熱意ある仲間を募集しています。</p>
+</div>
+<a class="text-sm font-bold text-primary hover:text-blue-700 flex items-center gap-1 group" href="#">
+                            全ての求人を見る 
+                            <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="flex flex-col gap-4">
+<div class="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-5 transition-all hover:border-primary/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-background-light text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">配送ドライバー</h3>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500 dark:text-slate-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">location_on</span> 全国エリア</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span>正社員</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span class="font-medium text-slate-700 dark:text-slate-300">時給 ¥1,500〜</span>
+</div>
+</div>
+</div>
+<button class="w-full sm:w-auto mt-2 sm:mt-0 h-9 rounded-lg bg-slate-100 px-4 text-sm font-bold text-slate-900 transition-colors hover:bg-primary hover:text-white dark:bg-slate-800 dark:text-white dark:hover:bg-primary">
+                                応募する
+                            </button>
+</div>
+<div class="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-5 transition-all hover:border-primary/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-background-light text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">倉庫内作業スタッフ</h3>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500 dark:text-slate-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">location_on</span> 東京都江東区</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span>アルバイト・パート</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span class="font-medium text-slate-700 dark:text-slate-300">時給 ¥1,300〜</span>
+</div>
+</div>
+</div>
+<button class="w-full sm:w-auto mt-2 sm:mt-0 h-9 rounded-lg bg-slate-100 px-4 text-sm font-bold text-slate-900 transition-colors hover:bg-primary hover:text-white dark:bg-slate-800 dark:text-white dark:hover:bg-primary">
+                                応募する
+                            </button>
+</div>
+<div class="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-5 transition-all hover:border-primary/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-background-light text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined">forklift</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">フォークリフトオペレーター</h3>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500 dark:text-slate-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">location_on</span> 大阪府大阪市</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span>契約社員</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span class="font-medium text-slate-700 dark:text-slate-300">時給 ¥1,450〜</span>
+</div>
+</div>
+</div>
+<button class="w-full sm:w-auto mt-2 sm:mt-0 h-9 rounded-lg bg-slate-100 px-4 text-sm font-bold text-slate-900 transition-colors hover:bg-primary hover:text-white dark:bg-slate-800 dark:text-white dark:hover:bg-primary">
+                                応募する
+                            </button>
+</div>
+<div class="group flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-5 transition-all hover:border-primary/30 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-background-light text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined">badge</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">運行管理者</h3>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500 dark:text-slate-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">location_on</span> リモート / 本社</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span>正社員</span>
+<span class="h-1 w-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
+<span class="font-medium text-slate-700 dark:text-slate-300">年収 500万円〜</span>
+</div>
+</div>
+</div>
+<button class="w-full sm:w-auto mt-2 sm:mt-0 h-9 rounded-lg bg-slate-100 px-4 text-sm font-bold text-slate-900 transition-colors hover:bg-primary hover:text-white dark:bg-slate-800 dark:text-white dark:hover:bg-primary">
+                                応募する
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<section class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50">
+<div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center text-center">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-4xl">新しいキャリアを始めませんか？</h2>
+<p class="mx-auto mt-4 max-w-xl text-lg text-slate-600 dark:text-slate-400">プロフィールを作成して、あなたにぴったりの物流企業の求人とマッチングしましょう。</p>
+<div class="mt-8 flex gap-4">
+<button class="inline-flex h-12 items-center justify-center rounded-lg bg-primary px-8 text-base font-bold text-white shadow-lg shadow-primary/30 transition-all hover:bg-blue-600 focus:ring-4 focus:ring-primary/30">
+                                会員登録する
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-slate-200 bg-white py-12 dark:border-slate-800 dark:bg-background-dark">
+<div class="mx-auto flex max-w-7xl flex-col gap-8 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+<div class="flex items-center gap-2">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">local_shipping</span>
+</div>
+<span class="text-lg font-bold text-slate-900 dark:text-white">LogiRecruit</span>
+</div>
+<div class="flex gap-8 text-sm font-medium text-slate-600 dark:text-slate-400">
+<a class="hover:text-primary transition-colors" href="#">プライバシーポリシー</a>
+<a class="hover:text-primary transition-colors" href="#">利用規約</a>
+<a class="hover:text-primary transition-colors" href="#">サポート</a>
+</div>
+</div>
+<div class="text-center text-sm text-slate-500 dark:text-slate-500">
+                    © 2023 LogiRecruit Inc. All rights reserved.
+                </div>
+</div>
+</footer>
+</div>
+
+</body></html>
